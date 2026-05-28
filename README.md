@@ -28,13 +28,40 @@ Dataset Boston Housing (cargado vía `fetch_openml`, con fallback a CMU StatLib)
 
 ## Entorno
 
-Notebooks ejecutados con Python + un entorno virtual local (`venv/`, no versionado). Dependencias principales:
+Notebooks ejecutados con **Python 3.12.10** en un entorno virtual local (`venv/`, no versionado en git).
 
-```
-pandas, numpy, scikit-learn (1.8), matplotlib, seaborn, python-docx, autoviz
+Versiones exactas usadas:
+
+| Paquete | Versión |
+|---------|---------|
+| scikit-learn | 1.8.0 |
+| pandas | 2.3.3 |
+| numpy | 2.4.4 |
+| scipy | 1.17.1 |
+| matplotlib | 3.10.8 |
+| seaborn | 0.13.2 |
+| python-docx | 1.2.0 |
+| autoviz | 0.1.905 |
+| jupyter | 1.1.1 |
+| notebook | 7.5.5 |
+| nbconvert | 7.17.0 |
+| ipykernel | 7.2.0 |
+
+> **Nota.** Boston Housing (Act3) se retiró de scikit-learn en la 1.2; el notebook lo carga vía `fetch_openml` con fallback a CMU StatLib, así que funciona en 1.8.
+
+### Recrear el entorno
+
+```bash
+python -m venv venv
+# Windows
+venv\Scripts\activate
+# Linux/macOS
+source venv/bin/activate
+
+pip install -r requirements.txt
 ```
 
-Cada notebook (`.ipynb`) está guardado **con sus outputs** para poder revisarlo sin re-ejecutar.
+Cada notebook (`.ipynb`) está guardado **con sus outputs** para revisarlo sin re-ejecutar.
 
 ## Material
 
